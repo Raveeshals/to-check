@@ -1,0 +1,368 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 12F1572 ]
+[d frameptr 6 ]
+"10 C:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"91 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"148
+[v _Sensing_Receiver Sensing_Receiver `(v  1 e 1 0 ]
+"168
+[v _Sensing_Validation Sensing_Validation `(uc  1 e 1 0 ]
+"181
+[v _FAN_Trigger_CODE FAN_Trigger_CODE `(v  1 e 1 0 ]
+"196
+[v _Old_Fan_status Old_Fan_status `(uc  1 e 1 0 ]
+"52 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+"50 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"59
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"69
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+"59 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"122
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+"134
+[v _IOCAF5_ISR IOCAF5_ISR `(v  1 e 1 0 ]
+"149
+[v _IOCAF5_SetInterruptHandler IOCAF5_SetInterruptHandler `(v  1 e 1 0 ]
+"156
+[v _IOCAF5_DefaultInterruptHandler IOCAF5_DefaultInterruptHandler `(v  1 e 1 0 ]
+"64 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+"109
+[v _get_TIMER0Status get_TIMER0Status `(ul  1 e 4 0 ]
+"114
+[v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
+"79 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\PIC10_PIC12_HEFlash.c
+[v _ReadWrite_HEFlash ReadWrite_HEFlash `(us  1 e 2 0 ]
+"144
+[v _Read_FLASH Read_FLASH `(v  1 e 1 0 ]
+"151
+[v _Unlock_FLASH Unlock_FLASH `(v  1 e 1 0 ]
+"159
+[v _Write_FLASH Write_FLASH `(v  1 e 1 0 ]
+"37 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\SoftDelay.c
+[v _get_DelayStatus get_DelayStatus `(a  1 e 1 0 ]
+"75
+[v _get_Delay_Time get_Delay_Time `(ul  1 e 4 0 ]
+"351 C:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC12-16F1xxx_DFP/1.7.242/xc8\pic\include\proc\pic12f1572.h
+[v _INTCON INTCON `VEuc  1 e 1 @11 ]
+[s S162 . 1 `uc 1 IOCIF 1 0 :1:0 
+`uc 1 INTF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 IOCIE 1 0 :1:3 
+`uc 1 INTE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"374
+[s S171 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 T0IE 1 0 :1:5 
+]
+[u S176 . 1 `S162 1 . 1 0 `S171 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES176  1 e 1 @11 ]
+[s S336 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+]
+"447
+[s S343 . 1 `uc 1 PORTA 1 0 :6:0 
+]
+[u S345 . 1 `S336 1 . 1 0 `S343 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES345  1 e 1 @12 ]
+"592
+[v _TMR0 TMR0 `VEuc  1 e 1 @21 ]
+"914
+[v _TRISA TRISA `VEuc  1 e 1 @140 ]
+"1077
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @149 ]
+[s S50 . 1 `uc 1 PS0 1 0 :1:0 
+`uc 1 PS1 1 0 :1:1 
+`uc 1 PS2 1 0 :1:2 
+`uc 1 PSA 1 0 :1:3 
+`uc 1 TMR0SE 1 0 :1:4 
+`uc 1 TMR0CS 1 0 :1:5 
+`uc 1 INTEDG 1 0 :1:6 
+`uc 1 nWPUEN 1 0 :1:7 
+]
+"1100
+[s S59 . 1 `uc 1 PS 1 0 :3:0 
+`uc 1 . 1 0 :1:3 
+`uc 1 T0SE 1 0 :1:4 
+`uc 1 T0CS 1 0 :1:5 
+]
+[u S64 . 1 `S50 1 . 1 0 `S59 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES64  1 e 1 @149 ]
+"1217
+[v _WDTCON WDTCON `VEuc  1 e 1 @151 ]
+"1276
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @152 ]
+"1334
+[v _OSCCON OSCCON `VEuc  1 e 1 @153 ]
+"1712
+[v _LATA LATA `VEuc  1 e 1 @268 ]
+[s S377 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 LATA5 1 0 :1:5 
+]
+"1730
+[s S384 . 1 `uc 1 LATA 1 0 :6:0 
+]
+[u S386 . 1 `S377 1 . 1 0 `S384 1 . 1 0 ]
+[v _LATAbits LATAbits `VES386  1 e 1 @268 ]
+"1914
+[v _BORCON BORCON `VEuc  1 e 1 @278 ]
+"2130
+[v _APFCON APFCON `VEuc  1 e 1 @285 ]
+"2242
+[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
+"2289
+[v _PMADR PMADR `VEus  1 e 2 @401 ]
+"2336
+[v _PMDAT PMDAT `VEus  1 e 2 @403 ]
+"2363
+[v _PMDATH PMDATH `VEuc  1 e 1 @404 ]
+"2383
+[v _PMCON1 PMCON1 `VEuc  1 e 1 @405 ]
+"2439
+[v _PMCON2 PMCON2 `VEuc  1 e 1 @406 ]
+"2743
+[v _WPUA WPUA `VEuc  1 e 1 @524 ]
+"2801
+[v _ODCONA ODCONA `VEuc  1 e 1 @652 ]
+"2854
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @780 ]
+"2907
+[v _INLVLA INLVLA `VEuc  1 e 1 @908 ]
+[s S130 . 1 `uc 1 IOCAP0 1 0 :1:0 
+`uc 1 IOCAP1 1 0 :1:1 
+`uc 1 IOCAP2 1 0 :1:2 
+`uc 1 IOCAP3 1 0 :1:3 
+`uc 1 IOCAP4 1 0 :1:4 
+`uc 1 IOCAP5 1 0 :1:5 
+]
+"2983
+[s S137 . 1 `uc 1 IOCAP 1 0 :6:0 
+]
+[u S139 . 1 `S130 1 . 1 0 `S137 1 . 1 0 ]
+[v _IOCAPbits IOCAPbits `VES139  1 e 1 @913 ]
+[s S108 . 1 `uc 1 IOCAN0 1 0 :1:0 
+`uc 1 IOCAN1 1 0 :1:1 
+`uc 1 IOCAN2 1 0 :1:2 
+`uc 1 IOCAN3 1 0 :1:3 
+`uc 1 IOCAN4 1 0 :1:4 
+`uc 1 IOCAN5 1 0 :1:5 
+]
+"3041
+[s S115 . 1 `uc 1 IOCAN 1 0 :6:0 
+]
+[u S117 . 1 `S108 1 . 1 0 `S115 1 . 1 0 ]
+[v _IOCANbits IOCANbits `VES117  1 e 1 @914 ]
+[s S86 . 1 `uc 1 IOCAF0 1 0 :1:0 
+`uc 1 IOCAF1 1 0 :1:1 
+`uc 1 IOCAF2 1 0 :1:2 
+`uc 1 IOCAF3 1 0 :1:3 
+`uc 1 IOCAF4 1 0 :1:4 
+`uc 1 IOCAF5 1 0 :1:5 
+]
+"3099
+[s S93 . 1 `uc 1 IOCAF 1 0 :6:0 
+]
+[u S95 . 1 `S86 1 . 1 0 `S93 1 . 1 0 ]
+[v _IOCAFbits IOCAFbits `VES95  1 e 1 @915 ]
+"8578
+[v _GIE GIE `VEb  1 e 0 @95 ]
+"9829
+[v _RD RD `VEb  1 e 0 @3240 ]
+"10111
+[v _WR WR `VEb  1 e 0 @3241 ]
+"10114
+[v _WREN WREN `VEb  1 e 0 @3242 ]
+"65 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\main.c
+[v _V_FreequencyCounter_u32 V_FreequencyCounter_u32 `ul  1 e 4 0 ]
+"66
+[v _V_Freequency_u32 V_Freequency_u32 `ul  1 s 4 V_Freequency_u32 ]
+"68
+[v _time_Scanning_Period time_Scanning_Period `ul  1 s 4 time_Scanning_Period ]
+"71
+[v _time_EEPROM_WRITE_Period time_EEPROM_WRITE_Period `ul  1 s 4 time_EEPROM_WRITE_Period ]
+"52 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/pin_manager.c
+[v _Flag_FreCounter Flag_FreCounter `a  1 e 1 0 ]
+"56
+[v _IOCAF5_InterruptHandler IOCAF5_InterruptHandler `*.37(v  1 e 2 0 ]
+"58 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/tmr0.c
+[v _timer0ReloadVal timer0ReloadVal `VEuc  1 e 1 0 ]
+"63
+[v _V_COUNTER_1ms V_COUNTER_1ms `ul  1 s 4 V_COUNTER_1ms ]
+"54 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\PIC10_PIC12_HEFlash.c
+[v _SaveInt SaveInt `uc  1 e 1 0 ]
+"91 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"113
+[v main@V_Fan_Status V_Fan_Status `uc  1 a 1 23 ]
+"112
+[v main@V_First_Time_Active V_First_Time_Active `a  1 a 1 22 ]
+"145
+} 0
+"168
+[v _Sensing_Validation Sensing_Validation `(uc  1 e 1 0 ]
+{
+"178
+} 0
+"148
+[v _Sensing_Receiver Sensing_Receiver `(v  1 e 1 0 ]
+{
+"165
+} 0
+"37 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\SoftDelay.c
+[v _get_DelayStatus get_DelayStatus `(a  1 e 1 0 ]
+{
+[v get_DelayStatus@v_TimerStartingValue_u32r v_TimerStartingValue_u32r `*.4ul  1 a 1 wreg ]
+"39
+[v get_DelayStatus@v_TimeDifference_Value_u32r v_TimeDifference_Value_u32r `ul  1 a 4 17 ]
+"37
+[v get_DelayStatus@v_TimerStartingValue_u32r v_TimerStartingValue_u32r `*.4ul  1 a 1 wreg ]
+[v get_DelayStatus@v_TimeDelay_u16r v_TimeDelay_u16r `us  1 p 2 8 ]
+"39
+[v get_DelayStatus@v_TimerStartingValue_u32r v_TimerStartingValue_u32r `*.4ul  1 a 1 21 ]
+"50
+} 0
+"75
+[v _get_Delay_Time get_Delay_Time `(ul  1 e 4 0 ]
+{
+[v get_Delay_Time@v_Timer_StartingValue_u32r v_Timer_StartingValue_u32r `*.4ul  1 a 1 wreg ]
+"77
+[v get_Delay_Time@v_Timer_CurrentValue_u32r v_Timer_CurrentValue_u32r `ul  1 a 4 12 ]
+[v get_Delay_Time@v_Time_Diff_Value_u32r v_Time_Diff_Value_u32r `ul  1 a 4 8 ]
+"75
+[v get_Delay_Time@v_Timer_StartingValue_u32r v_Timer_StartingValue_u32r `*.4ul  1 a 1 wreg ]
+"80
+[v get_Delay_Time@v_Timer_StartingValue_u32r v_Timer_StartingValue_u32r `*.4ul  1 a 1 16 ]
+"100
+} 0
+"109 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/tmr0.c
+[v _get_TIMER0Status get_TIMER0Status `(ul  1 e 4 0 ]
+{
+"112
+} 0
+"50 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"57
+} 0
+"69
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+{
+"73
+} 0
+"64 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+{
+"85
+} 0
+"59 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"120
+} 0
+"149
+[v _IOCAF5_SetInterruptHandler IOCAF5_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCAF5_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"151
+} 0
+"59 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"67
+} 0
+"196 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\main.c
+[v _Old_Fan_status Old_Fan_status `(uc  1 e 1 0 ]
+{
+"198
+[v Old_Fan_status@V_Fan_status_on V_Fan_status_on `uc  1 a 1 11 ]
+"201
+} 0
+"79 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\PIC10_PIC12_HEFlash.c
+[v _ReadWrite_HEFlash ReadWrite_HEFlash `(us  1 e 2 0 ]
+{
+[v ReadWrite_HEFlash@rw rw `uc  1 a 1 wreg ]
+"80
+[v ReadWrite_HEFlash@addr addr `us  1 a 2 7 ]
+"90
+[v ReadWrite_HEFlash@cnt cnt `uc  1 a 1 10 ]
+"79
+[v ReadWrite_HEFlash@rw rw `uc  1 a 1 wreg ]
+[v ReadWrite_HEFlash@data data `uc  1 p 1 2 ]
+[v ReadWrite_HEFlash@rowstartaddr rowstartaddr `us  1 p 2 3 ]
+"85
+[v ReadWrite_HEFlash@rw rw `uc  1 a 1 9 ]
+"128
+} 0
+"159
+[v _Write_FLASH Write_FLASH `(v  1 e 1 0 ]
+{
+"164
+} 0
+"151
+[v _Unlock_FLASH Unlock_FLASH `(v  1 e 1 0 ]
+{
+"157
+} 0
+"144
+[v _Read_FLASH Read_FLASH `(v  1 e 1 0 ]
+{
+[v Read_FLASH@address address `us  1 p 2 0 ]
+"149
+} 0
+"181 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\main.c
+[v _FAN_Trigger_CODE FAN_Trigger_CODE `(v  1 e 1 0 ]
+{
+[v FAN_Trigger_CODE@fan_status fan_status `uc  1 a 1 wreg ]
+[v FAN_Trigger_CODE@fan_status fan_status `uc  1 a 1 wreg ]
+[v FAN_Trigger_CODE@fan_status fan_status `uc  1 a 1 0 ]
+"193
+} 0
+"52 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+{
+"63
+} 0
+"114 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/tmr0.c
+[v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
+{
+"121
+} 0
+"122 I:\SMART IR REMOTE CONTROL FAN\Managment\IRFAN\ir fan\IR_FAN_VER4_pic10f1572_.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+{
+"129
+} 0
+"134
+[v _IOCAF5_ISR IOCAF5_ISR `(v  1 e 1 0 ]
+{
+"144
+} 0
+"156
+[v _IOCAF5_DefaultInterruptHandler IOCAF5_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"159
+} 0
